@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This fork sits on the reference and learning shelf of the collection. The Algorithms in Python gathers implementations of algorithms and data structures for education, organised by field, from sorting and searching to graphs, dynamic programming, machine learning, maths, physics and web programming. The shelf role is a working reference: when agent, data or product work needs a clear, readable implementation of a standard method to learn from or to check an approach against, this is the shelf copy we reach for first.
 
